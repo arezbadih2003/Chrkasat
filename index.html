@@ -1,0 +1,259 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3"><link rel="icon" type="image/png" href="/apple-touch-icon.png?v=3"><meta name="apple-mobile-web-app-title" content="چرکەسات"></head><body>
+<title>چرکەسات</title>
+<meta name="claude:search" content="Chrkasat (چرکەسات): a Kurdish, Arabic and English website for designing custom printed photo books. Pick one of 22 countries (Turkey, Jordan, Maldives, Switzerland, Dubai, Kurdistan and more) or a theme, choose from several ready cover designs or add your own photos, choose any page count, add fonts and stickers, and preview the book in 3D. Beige and brown paper look.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Naskh+Arabic:wght@400;700&family=Vazirmatn:wght@400;700&family=Cairo:wght@400;700&family=Tajawal:wght@400;700&family=Lalezar&family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;700&family=El+Messiri:wght@400;700&family=Rakkas&family=Mada:wght@400;700&family=Playfair+Display:wght@400;700&family=Pacifico&family=Dancing+Script:wght@400;700&family=Caveat:wght@400;700&family=Lobster&family=Oswald:wght@400;700&family=Noto+Sans:wght@400;500;700&family=Noto+Sans+Arabic:wght@400;500;700&display=swap">
+
+
+<div id="root" class="app" dir="rtl" lang="ckb">
+<header class="top"><div class="wrap bar" dir="ltr">
+<button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+<a class="logo" href="#home" aria-label="چرکەسات">
+    <img src="data:image/png;base64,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" alt="چرکەسات" class="logoimg">
+  </a>
+  </div>
+<div id="drawer" hidden><input type="search" id="q" aria-label="Search">
+<nav class="nav" aria-label="Menu">
+    <a href="#home" data-nav="home" data-t="n_home"></a>
+    <a href="#samples" data-nav="samples" data-t="n_samples"></a>
+    <a href="#studio" data-nav="studio" data-t="n_studio"></a>
+    <a href="#prices" data-nav="prices" data-t="n_prices"></a>
+    <a href="#order" data-nav="order" data-t="n_order"></a>
+    <a href="#files" data-nav="files" data-t="n_files"></a>
+  </nav>
+  <div id="hits"></div><div class="langs" id="langs"></div></div>
+</header>
+
+<main>
+<!-- home -->
+<div class="view" id="v-home">
+  <section class="hero"><div class="wrap heroGrid">
+    <div class="heroText">
+      <p class="kick rise" style="--d:0" data-t="kicker"></p>
+      <h1 class="bw rise" style="--d:1">چرکەسات</h1>
+      <p class="latin rise" style="--d:2">CHRKASAT</p>
+      <p class="lead rise" style="--d:3" data-t="heroLead"></p>
+      <div class="ctas rise" style="--d:4"><a class="btn" href="#studio" data-t="ctaStart"></a><a class="btn ghost" href="#samples" data-t="ctaSamples"></a></div>
+    </div>
+    <div class="heroStage rise" style="--d:2" id="heroStage">
+      <div class="orb"></div>
+      <div class="stage3d" id="heroBook" role="img" aria-label="3D book" style="background:none;min-height:0"></div>
+      <div class="fl pol p1"></div><div class="fl pol p2"></div>
+      <span class="fl st s1" aria-hidden="true">✨</span><span class="fl st s2" aria-hidden="true">❤️</span><span class="fl st s3" aria-hidden="true">✈️</span>
+    </div>
+  </div></section>
+  <div class="marq" aria-hidden="true"><div class="track" id="track"></div></div>
+  <section class="cstrip"><div class="ctrack" id="ctrack"></div></section>
+  <section class="dark"><div class="wrap sec rv"><div class="stats" id="stats"></div></div></section>
+</div>
+
+<!-- samples -->
+<div class="view" id="v-samples" hidden><div class="wrap">
+  <div class="phead"><h2 data-t="galTitle"></h2><p data-t="galHint"></p></div>
+  <div class="filters" id="filters"></div>
+  <div class="gal" id="gal"></div>
+  <div class="viewer" id="view">
+    <div class="stage">
+      <div class="frame" id="frame"></div>
+      <div class="pager"><button id="prev" data-t="prev"></button><span id="where"></span><button id="next" data-t="next"></button></div>
+    </div>
+    <div class="panel">
+      <h3 id="name"></h3>
+      <div class="cchips" id="cRow2"></div>
+      <div class="dgrid" id="dGrid2"></div>
+      <div><div class="label" data-t="size"></div><div class="opts" id="sizes"></div></div>
+      <div><div class="label" data-t="pageCount"></div><div id="pages"></div></div>
+      <div><div class="price" id="price"></div><p class="note" data-t="sample"></p></div>
+      <div class="summary" id="summary"></div>
+      <a class="tg" id="tg" target="_blank" rel="noopener" data-t="tg"></a>
+      <button id="copy"></button>
+      <a class="btn" href="#studio" data-t="useSample"></a>
+    </div>
+  </div>
+</div></div>
+
+<!-- studio -->
+<div class="view" id="v-studio" hidden><div class="wrap">
+  <div class="phead"><h2 data-t="design"></h2><p data-t="designHow"></p></div>
+  <div class="studio">
+    <div class="card" id="editor">
+      <div><div class="label" data-t="pickCover"></div><p class="note" data-t="pickHint"></p></div>
+      <div class="cchips" id="cRow"></div>
+      <div class="dgrid" id="dGrid"></div>
+      <div class="group col">
+        <div><div class="label" data-t="size"></div><div class="opts" id="sizes2"></div></div>
+        <div><div class="label" data-t="pageCount"></div><div id="pages2"></div></div>
+      </div>
+      <div class="opts" id="histbar"><button id="undoB"></button><button id="redoB"></button><button id="booksB"></button><button id="newB"></button></div>
+      <dialog id="booksDlg"><div class="col"><b id="booksT"></b><div id="booksList"></div><button id="booksClose"></button></div></dialog>
+      <div class="opts tabs" id="tabs"></div>
+      <div id="pagebar" class="col">
+        <div class="strip" id="strip"></div>
+        <b id="where2"></b>
+        <div class="opts"><button id="addPage" data-t="addPage"></button><button id="earlier" data-t="earlier"></button><button id="later" data-t="later"></button><button id="toFirst" data-t="toFirst"></button><button id="toLast" data-t="toLast"></button><button id="delPage" data-t="delPage"></button></div>
+        <label class="file"><span data-t="many"></span><input type="file" id="files" accept="image/*" multiple></label>
+      </div>
+      <div id="coverbar" class="col">
+        <div><div class="label" data-t="dir"></div><div class="opts" id="dirs"></div></div>
+        <div class="opts" id="sides"></div>
+      </div>
+      <button id="keepDesign" data-t="dsKeep" hidden></button>
+      <div class="board"><canvas id="canvas"></canvas></div>
+      <p class="note" id="swapHint" data-t="swapHint" hidden></p>
+      <div class="tools" id="tools">
+        <button id="toolPhoto"><b>＋</b><span data-t="addPhoto"></span></button>
+        <button id="addText"><b>Aa</b><span data-t="addText"></span></button>
+        <button id="toolPic"><b>🖼</b><span data-t="addPic"></span></button>
+        <button id="toolSticker" aria-pressed="false"><b>★</b><span data-t="stickers"></span></button>
+      </div>
+      <div class="stk" id="stk" hidden></div>
+      <div id="spineBox" class="col">
+        <label><span class="label" data-t="spineText"></span><input type="text" id="spineT" maxlength="60"></label>
+        <label><span data-t="color"></span> <input type="color" id="spineC"></label>
+        <label><span data-t="bg"></span> <input type="color" id="spineB"></label>
+        <label><span data-t="spineW"></span> <input type="number" id="spineW" min="3" max="60"><input type="range" id="spineWr" min="3" max="60" step="1"></label>
+        <div><div class="label" data-t="font"></div><div class="fonts" id="spineFonts"></div></div>
+        <label><span data-t="spineSize"></span><input type="range" id="spineS" min="20" max="90" step="1"></label>
+      </div>
+      <div id="surfBox" class="col">
+        <div id="photoBox" class="col">
+          <b data-t="photoSel"></b>
+          <label><span data-t="zoom"></span><input type="range" id="zoom" min="1" max="3" step="0.05"></label>
+          <div class="opts" id="fits"></div>
+          <label><span data-t="rotate"></span> <b id="rotVal" dir="ltr"></b><input type="range" id="rot" min="-180" max="180" step="1"></label>
+          <div class="rotrow"><button id="rotL" dir="ltr">↺ 90°</button><button id="rotR" dir="ltr">↻ 90°</button><button id="rot0" dir="ltr">0°</button></div>
+          <button id="repPhoto" data-t="repPhoto"></button>
+          <button id="delPhoto" data-t="delPhoto"></button>
+        </div>
+        <div id="textBox" class="col">
+          <label><span class="label" data-t="textSel"></span><textarea id="words" rows="2" maxlength="300"></textarea></label>
+          <div><div class="label" data-t="font"></div><div class="fonts" id="fonts"></div></div>
+          <label><span data-t="textSize"></span><input type="range" id="tsize" min="2" max="20" step="0.5"></label>
+          <label><span data-t="color"></span> <input type="color" id="tcolor"></label>
+          <div class="opts" dir="ltr"><button data-al="-1">⇤ Left</button><button data-al="0">↔ Center</button><button data-al="1">Right ⇥</button></div>
+          <button id="delText" data-t="delText"></button>
+        </div>
+        <div id="stickerBox" class="col">
+          <b data-t="stickerSel"></b>
+          <label><span data-t="textSize"></span><input type="range" id="ssize" min="4" max="70" step="1"></label>
+          <label><span data-t="rotate"></span><input type="range" id="srot" min="-180" max="180" step="1"></label>
+          <button id="delSticker" data-t="delSticker"></button>
+        </div>
+        <div id="picBox" class="col" hidden>
+          <b data-t="picSel"></b>
+          <label><span data-t="textSize"></span><input type="range" id="psize" min="5" max="130" step="1"></label>
+          <label><span data-t="rotate"></span><input type="range" id="prot" min="-180" max="180" step="1"></label>
+          <label><span class="label" data-t="blend"></span><select id="pblend"></select></label>
+          <label><span data-t="opacity"></span><input type="range" id="palpha" min="10" max="100" step="1"></label>
+          <div class="label" data-t="tint"></div><div class="swrow" id="tintSw"></div>
+          <label><span data-t="color"></span> <input type="color" id="ptint"></label>
+          <button id="repPic" data-t="repPhoto"></button><button id="delPic" data-t="delPic"></button>
+        </div>
+        <div id="backBox" class="col group">
+          <div class="swrow" id="backSw" hidden></div>
+          <button id="pick" aria-pressed="false" hidden></button>
+          <div id="backSize" class="col">
+            <label><span data-t="boxW"></span> <b id="boxWv" dir="ltr"></b><input type="range" id="boxW" min="3" step="0.5"></label>
+            <label><span data-t="boxH"></span> <b id="boxHv" dir="ltr"></b><input type="range" id="boxH" min="3" step="0.5"></label>
+            <div class="label" data-t="x_each"></div>
+            <label><span data-t="x_pw"></span> <input type="number" id="phW" min="1" step="0.1" inputmode="decimal" dir="ltr"></label>
+            <label><span data-t="x_ph"></span> <input type="number" id="phH" min="1" step="0.1" inputmode="decimal" dir="ltr"></label>
+            <div class="label" data-t="x_gapT"></div><div class="opts" id="gapQ"></div>
+            <button id="boxReset" data-t="boxReset"></button>
+          </div>
+        </div>
+        <div class="col group">
+          <div><div class="label" data-t="layout"></div><div class="opts" id="layouts"></div></div>
+          <label><span id="marginT" data-t="margin"></span><input type="range" id="margin" min="0" max="30" step="1"></label>
+          <label><span data-t="bg"></span> <input type="color" id="bg"></label>
+        </div>
+      </div>
+      <input type="file" id="one" accept="image/*" hidden>
+      <input type="file" id="onePic" accept="image/*" multiple hidden>
+      <p id="count" style="font-weight:700"></p>
+      <div class="col" id="pdfopts"><b id="pdfT"></b><div id="pdfColor" class="opts"></div><div id="pdfQ" class="opts"></div><p class="note" id="pdfN"></p></div>
+      <button class="main" id="save" data-t="save"></button>
+      <button id="saveCover" data-t="x_saveCover"></button>
+      <button id="saveInside" data-t="x_saveInside"></button>
+      <button id="send" data-t="send" hidden></button>
+      <p id="status" role="status"></p>
+      <p class="note" data-t="private"></p>
+    </div>
+
+    <aside class="card prev3d" id="prev3d">
+      <h3 data-t="prev3d"></h3>
+      <div class="opts tabs" id="m3"></div>
+      <div class="stage3d" id="stage3d"></div>
+      <div class="opts" id="viewBtns" style="justify-content:center"></div>
+      <div class="angles" id="angles">
+        <label><span data-t="angleY"></span> <b id="yawVal" dir="ltr"></b><input type="range" id="yaw" min="0" max="360" step="1" dir="ltr"></label>
+        <label><span data-t="angleX"></span> <b id="pitchVal" dir="ltr"></b><input type="range" id="pitch" min="-180" max="180" step="1" dir="ltr"></label>
+      </div>
+      <div id="flipNav" class="pager" style="justify-content:center" hidden>
+        <button id="flipPrev" data-t="prev"></button><span id="flipLabel"></span><button id="flipNext" data-t="next"></button>
+      </div>
+      <p class="note" id="hint3d"></p>
+    </aside>
+  </div>
+  <button class="btn jump" id="jump3d" hidden data-t="jump3d"></button>
+</div></div>
+
+<!-- prices -->
+<div class="view" id="v-prices" hidden><div class="wrap">
+  <div class="phead"><h2 data-t="priceTitle"></h2></div>
+  <div class="scale">
+    <div class="sheet" style="--w:40%;--r:210/297"><strong>A4</strong><span class="dim"></span></div>
+    <div class="sheet" style="--w:33.5%;--r:176/250"><strong>B5</strong><span class="dim"></span></div>
+    <div class="sheet" style="--w:28.2%;--r:148/210"><strong>A5</strong><span class="dim"></span></div>
+  </div>
+  <div class="opts" id="priceLang" style="justify-content:center"></div>
+  <img id="priceImg" alt="Chrkasat album prices" style="display:block;width:100%;max-width:520px;margin:14px auto">
+  <div class="table" hidden><table id="table"></table></div>
+  <p class="note" id="extra" hidden style="margin-top:10px"></p>
+  <div class="card calc">
+    <h3 data-t="calcTitle"></h3>
+    <div><div class="label" data-t="size"></div><div class="opts" id="sizes3"></div></div>
+    <div><div class="label" data-t="pageCount"></div><div id="pages3"></div></div>
+    <div class="price" id="price3"></div>
+    <a class="btn" href="#studio" data-t="ctaStart"></a>
+  </div>
+</div></div>
+
+<!-- order -->
+<div class="view" id="v-order" hidden><div class="wrap">
+  <div class="phead"><h2 data-t="order"></h2><p data-t="orderHow"></p></div>
+  <div class="card" style="max-width:560px">
+    <b data-t="orderSummary"></b>
+    <div class="summary" id="summary2"></div>
+    <a class="tg" id="tg2" target="_blank" rel="noopener" data-t="tg"></a>
+    <button id="copy2"></button>
+    <p class="note" id="soon" data-t="soon"></p>
+  </div>
+</div></div>
+<!-- saved PDF files -->
+<div class="view" id="v-files" hidden><div class="wrap">
+  <div class="phead"><h2 data-t="n_files"></h2><p data-t="filesHow"></p></div>
+  <div hidden><button id="publish"></button><button id="pubSend" hidden></button><p id="pubMsg"></p></div>
+  <div class="pdfcard" style="margin-bottom:14px"><b data-t="opT"></b><p class="note" data-t="opHow"></p><label class="file"><span data-t="opBtn"></span><input type="file" id="openPdf" accept="application/pdf,.pdf"></label><p class="note" id="opMsg" role="status"></p></div>
+  <p id="filesMsg" role="status"></p>
+  <div class="filegrid" id="fileGrid"></div>
+</div></div>
+</main>
+<dialog id="dsDlg"><div class="col"><b id="dsT"></b>
+  <label><span class="label" data-t="dsWhere"></span><select id="dsItem"></select></label>
+  <label><span class="label" data-t="dsName"></span><input type="text" id="dsName" maxlength="40"></label>
+  <button class="main" id="dsSave" data-t="dsSave"></button><button id="dsSkip" data-t="dsSkip"></button></div></dialog>
+<dialog id="pdfDlg"><div class="col"><b id="dlgT"></b><p class="note" id="dlgInfo"></p>
+  <button class="main" id="dlgPhone"></button><button id="dlgFiles"></button><button id="dlgClose"></button><p class="note" id="dlgMsg" role="status"></p></div></dialog>
+
+<footer><div class="wrap">
+  <a class="logo" href="#home"><span>چرکەسات</span></a>
+  <p data-t="footer"></p>
+</div></footer>
+
+</div>
+<script src="script.js"></script>
+
+
+</body></html>
